@@ -1,4 +1,4 @@
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 const { db } = require("../database/database");
 
 function criarUsuario({ nome, sobrenome, email, senha }) {
@@ -35,7 +35,9 @@ function buscarUsuarioPorEmail(email) {
       `SELECT * FROM usuarios WHERE email = ?`,
       [email],
       (err, row) => {
-        if (err) return reject(err);
+        if (err) {
+          return reject(err);
+        }
         resolve(row);
       }
     );
@@ -45,11 +47,15 @@ function buscarUsuarioPorEmail(email) {
 async function validarLogin(email, senha) {
   const usuario = await buscarUsuarioPorEmail(email);
 
-  if (!usuario) return null;
+  if (!usuario) {
+    return null;
+  }
 
   const senhaValida = await bcrypt.compare(senha, usuario.senha);
 
-  if (!senhaValida) return null;
+  if (!senhaValida) {
+    return null;
+  }
 
   return {
     id: usuario.id,

@@ -21,7 +21,9 @@ const options = {
       }
     ]
   },
-  apis: [path.join(__dirname, "./routes/*.js")]
+  apis: [path.join(__dirname, "routes/*.js")]
 };
 
-module.exports = swaggerJsdoc(options);
+const swaggerSpec = swaggerJsdoc(options);
+
+module.exports = swaggerSpec;

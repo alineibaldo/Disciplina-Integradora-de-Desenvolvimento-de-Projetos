@@ -5,6 +5,13 @@ const { getById, remove } = require("../controllers/usuariosController");
 
 /**
  * @swagger
+ * tags:
+ *   name: Usuários
+ *   description: Rotas de usuários
+ */
+
+/**
+ * @swagger
  * /usuarios/{id}:
  *   get:
  *     summary: Busca usuário por ID
