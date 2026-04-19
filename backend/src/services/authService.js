@@ -1,4 +1,4 @@
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 const { db } = require("../database/database");
 
 function criarUsuario({ nome, sobrenome, email, senha }) {
