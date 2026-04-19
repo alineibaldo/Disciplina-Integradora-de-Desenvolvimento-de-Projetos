@@ -1,4 +1,4 @@
-# 📏 Sistema de Medidas Pessoais
+# Sistema de Medidas Pessoais
 
 ## 📌 Descrição do Projeto
 
@@ -137,8 +137,8 @@ http://localhost:5173
 
 O sistema pode ser acessado online:
 
-* 🔹 Frontend: (adicionar link Vercel)
-* 🔹 Backend: (adicionar link Render)
+* 🔹 Frontend: https://disciplina-integradora-de-desenvolv-tau.vercel.app/
+* 🔹 Backend: https://disciplina-integradora-medidas-backend.onrender.com/
 
 ---
 
