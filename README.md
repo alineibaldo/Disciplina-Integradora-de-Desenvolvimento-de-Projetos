@@ -137,7 +137,7 @@ http://localhost:5173
 
 O sistema pode ser acessado online:
 
-* 🔹 Frontend: https://disciplina-integradora-de-desenvolv-tau.vercel.app/
+* 🔹 Frontend: https://disciplina-integradora-de-desenvolv.vercel.app/
 * 🔹 Backend: https://disciplina-integradora-medidas-backend.onrender.com/
 
 ---
