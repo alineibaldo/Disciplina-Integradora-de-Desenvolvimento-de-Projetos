@@ -200,4 +200,4 @@ Durante o desenvolvimento deste projeto, foram aplicados conceitos de:
 
 ## 📌 Observação
 
-Este projeto foi desenvolvido para fins acadêmicos na disciplina de Desenvolvimento de Sistemas.
+Este projeto foi desenvolvido para fins acadêmicos na Disciplina Integradora de Desenvolvimento de Projetos
