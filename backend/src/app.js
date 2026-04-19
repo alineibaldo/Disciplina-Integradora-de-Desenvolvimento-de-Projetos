@@ -21,6 +21,10 @@ app.get("/", (req, res) => {
   res.json({ message: "API Sistema de Medidas Pessoais funcionando." });
 });
 
+app.get("/api-docs", (req, res) => {
+  res.redirect("/api-docs/");
+});
+
 app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.use("/auth", authRoutes);
